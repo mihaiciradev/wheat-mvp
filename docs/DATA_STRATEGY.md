@@ -6,7 +6,7 @@ There is no wheat dataset in this repository. A first technical set of about 20â
 
 | Kind | Location | In Git |
 | --- | --- | --- |
-| Raw photographs | `datasets/incoming/` or `datasets/raw/` | No |
+| Raw photographs | `datasets/incoming/<session-id>/` | No |
 | Manifest | Local `datasets/manifest.json`, copied from `datasets/manifest.example.json` | Example only |
 | Automatic predictions | Written by the pipeline, never replaced in place | No |
 | Human corrections | Separate records referencing the prediction | No, until a small approved fixture is needed |

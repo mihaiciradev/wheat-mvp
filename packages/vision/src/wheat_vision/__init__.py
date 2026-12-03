@@ -2,7 +2,8 @@
 
 The package must stay runnable without the web API, a database, or cloud storage.
 Phase 0 exposes image loading, experimental quality checks, and a Mavic 3M
-capture reader that does not produce plot measurements.
+capture reader that does not produce plot measurements. Phase 1 intake inspects
+an incoming folder without modifying the originals and without measuring a plot.
 """
 
 from wheat_vision.capture import CaptureReadError, CaptureSummary, summarize_capture

@@ -196,6 +196,11 @@ def _read_band(path: Path, key: str) -> BandSummary:
     )
 
 
+def read_xmp_attributes(data: bytes) -> dict[str, str]:
+    """Return the first drone-dji or tiff attribute for each name. The file is not modified."""
+    return _attributes(data)
+
+
 def _attributes(data: bytes) -> dict[str, str]:
     found: dict[str, str] = {}
     for match in _ATTR.finditer(data):

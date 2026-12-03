@@ -1,4 +1,24 @@
 {
   "version": 1,
-  "images": []
+  "session": {
+    "id": "visit-id",
+    "site": null,
+    "notes": null
+  },
+  "images": [
+    {
+      "id": "frame-001",
+      "path": "original-file-name.jpg",
+      "microplot_id": null,
+      "width_m": null,
+      "length_m": null,
+      "row_count": null,
+      "row_spacing_m": null,
+      "gsd_m": null,
+      "growth_stage": null,
+      "border_marking": null,
+      "captured_at": null,
+      "camera_notes": null
+    }
+  ]
 }
