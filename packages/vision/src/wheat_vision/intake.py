@@ -28,8 +28,7 @@ IMAGE_SUFFIXES = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".webp", ".heic"}
 
 SUITABILITY_NOTES = (
     "Labels are for intake review. Blur and exposure use provisional thresholds. "
-    "A nominal spacing from altitude and focal length is not a plot calibration. "
-    + NOTES
+    "A nominal spacing from altitude and focal length is not a plot calibration. " + NOTES
 )
 
 
@@ -194,9 +193,7 @@ def render_markdown(report: IntakeReport) -> str:
         if item.relative_altitude_m is not None:
             lines.append(f"- Relative altitude in the file: {item.relative_altitude_m:.2f} m")
         if item.scale_m_per_px is not None and item.scale_source:
-            lines.append(
-                f"- Scale used: {item.scale_m_per_px:.5f} m/px ({item.scale_source})"
-            )
+            lines.append(f"- Scale used: {item.scale_m_per_px:.5f} m/px ({item.scale_source})")
         if item.pixels_along_width is not None and item.pixels_along_length is not None:
             lines.append(
                 "- Pixels across the stated plot: "
@@ -340,10 +337,7 @@ def _classify(
         name = band_name or "one spectral band"
         return (
             "companion_band",
-            (
-                f"This file is {name}, a single-band frame. "
-                "It is not a plot photograph on its own.",
-            ),
+            (f"This file is {name}, a single-band frame. It is not a plot photograph on its own.",),
         )
     if altitude is not None and altitude < GROUND_LEVEL_M:
         return (
@@ -373,8 +367,7 @@ def _classify(
                 (
                     f"The stated plot would be about {short_side:.0f} pixels on its shorter side. "
                     f"That is below the provisional {PLOT_MIN_SHORT_SIDE_PX} pixel review bar, "
-                    "so the frame is a field overview rather than a plot photograph. "
-                    + scale_note,
+                    "so the frame is a field overview rather than a plot photograph. " + scale_note,
                 ),
             )
         if not microplot_id:
