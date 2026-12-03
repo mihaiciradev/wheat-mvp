@@ -28,7 +28,7 @@ Checked on 10 November 2026 (Europe/Bucharest) with `bash scripts/smoke.sh`, the
 
 ## Next
 
-Phase 1 image feasibility, after real photographs and the four answers in `docs/OPEN_QUESTIONS.md` are available. The CV work is specified in `docs/CV_STRATEGY.md`.
+Phase 1 image feasibility, after a real session is placed in `datasets/incoming/<session-id>/` and the remaining answers in `docs/OPEN_QUESTIONS.md` are filled in. Intake, before any measurement, is `scripts/intake_report.py` and `docs/INTAKE.md`. The CV work is specified in `docs/CV_STRATEGY.md`.
 
 ## Blockers
 

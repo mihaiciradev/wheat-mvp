@@ -71,3 +71,9 @@ Date: 2026-11-11
 Date: 2026-11-13
 
 The spectral enterprise aircraft is the Mavic 3 Multispectral, including the EU model. DJI Pilot 2 flies it. DJI Terra Agriculture is the DJI map product. FlightHub 2 is not used, because DJI excludes this aircraft. Fenia reads exported images and does not require a DJI license to run.
+
+## D13. Intake reviews files and does not measure plots
+
+Date: 2026-12-03
+
+A visit lives in `datasets/incoming/<session-id>/` with a manifest. `scripts/intake_report.py` reads those files and writes the review under `datasets/derived/intake/`. Originals are not rewritten. Pixels across a plot are computed only from stated metres plus a manifest scale or a nominal spacing already stored as altitude and focal length in pixels. Suitability labels are not cover, rows, gaps, or counts. The public Mavic 3M example is not a field session.

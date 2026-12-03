@@ -2,7 +2,7 @@
 
 Raw field photographs are not stored in Git.
 
-Place a local feasibility set in `datasets/incoming/` (gitignored). Describe it with a copy of `manifest.example.json` named `manifest.json` (also keep that copy out of Git if it contains local paths you do not want published).
+Place one visit in `datasets/incoming/<session-id>/` (gitignored). Keep the original filenames and metadata. Describe the visit with `manifest.json`, copied from `manifest.example.json` or created with `python scripts/intake_report.py init`. The intake rules are in `docs/INTAKE.md`.
 
 `datasets/raw/` and `datasets/derived/` are reserved for originals and generated masks or overlays. Both are gitignored.
 
