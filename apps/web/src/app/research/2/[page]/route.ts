@@ -5,8 +5,13 @@ import { hasResearchAccess } from "@/lib/research-gate";
 
 export const dynamic = "force-dynamic";
 
-/** The three pages of research #2, served exactly as they were generated. */
-const PAGES = new Set(["stadiu.html", "raport.html", "programe_cartografiere.html"]);
+/** The pages of research #2, served exactly as they were generated. */
+const PAGES = new Set([
+  "stadiu.html",
+  "raport.html",
+  "programe_cartografiere.html",
+  "microparcele.html",
+]);
 
 export async function GET(
   request: Request,
