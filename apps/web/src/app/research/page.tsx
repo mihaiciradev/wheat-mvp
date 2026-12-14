@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 import { unlockResearch } from "@/app/research/actions";
 import { hasResearchAccess } from "@/lib/research-gate";
@@ -77,6 +78,9 @@ function Report() {
   return (
     <div className="research">
       <p className="eyebrow">Note de lucru</p>
+      <p>
+        <Link href="/research/2">Cercetarea nr. 2: zborul de test cu drona multispectrală →</Link>
+      </p>
       <h1>Ce putem citi din aceste cadre.</h1>
       <p className="lede">
         Trei declanșări din exemplul Pix4D pentru DJI Mavic 3 Multispectral: orz de toamnă, 5
