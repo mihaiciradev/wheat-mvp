@@ -27,6 +27,11 @@ const PAGES = [
     title: "Programe pentru hărți",
     text: "DJI Terra și OpenDroneMap: ce face fiecare, cât costă și ce ne trebuie.",
   },
+  {
+    href: "/research/2/microparcele.html",
+    title: "Plante, buruieni și microparcele",
+    text: "Numărarea plantelor, suprafața de frunze fără buruieni și comparația între parcele.",
+  },
 ];
 
 export default async function ResearchTwoPage() {
@@ -35,6 +40,9 @@ export default async function ResearchTwoPage() {
   }
   return (
     <div className="research">
+      <p>
+        <Link href="/research">← Toate cercetările</Link>
+      </p>
       <p className="eyebrow">Cercetarea nr. 2</p>
       <h1>Zborul de test cu drona multispectrală.</h1>
       <p className="lede">
@@ -51,9 +59,6 @@ export default async function ResearchTwoPage() {
           </li>
         ))}
       </ul>
-      <p>
-        <Link href="/research">← Cercetarea nr. 1: exemplul Pix4D</Link>
-      </p>
     </div>
   );
 }
