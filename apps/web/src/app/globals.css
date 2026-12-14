@@ -295,3 +295,25 @@ h1 {
     grid-template-columns: 1fr;
   }
 }
+
+.research-index {
+  max-width: 40rem;
+  margin: 1.6rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.research-index li {
+  padding: 1rem 0;
+  border-top: 1px solid rgba(184, 255, 228, 0.35);
+}
+
+.research-index a {
+  font-size: 1.15rem;
+  font-weight: 620;
+}
+
+.research-index p {
+  margin: 0.35rem 0 0;
+  color: #b7d4c8;
+}

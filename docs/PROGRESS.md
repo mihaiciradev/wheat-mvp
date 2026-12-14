@@ -26,6 +26,16 @@ Checked on 10 November 2026 (Europe/Bucharest) with `bash scripts/smoke.sh`, the
 
 `npm audit` in `apps/web` reports 8 moderate issues, all from `minimatch` through the TypeScript ESLint tooling that Next.js pins. They are not in the production page runtime. They were left in place rather than forcing a breaking lint upgrade.
 
+## Research 2: test flight (December 2026)
+
+The first flight over the research centre's field was analysed with classical image processing. Scripts and results are in `experiments/2026-12-zbor-test/`. The three Romanian pages are at `/research/2`, behind the research PIN.
+
+- All captures are over one small spot, so no plot-level number exists yet.
+- Straight down from about 2 m, the four MS bands align (edge correlation 0.36-0.57). They do not align from an oblique angle or below about 1.5 m.
+- Row spacing from a 2D FFT is about 14 cm. It depends on the logged altitude.
+- RTK had no corrections, so positions are good to about 1 m. No calibration panel was photographed.
+- Next run: exclude weeds by row position, count plants approximately, measure vigour per microplot, compare microplots from video.
+
 ## Next
 
 Phase 1 image feasibility, after a real session is placed in `datasets/incoming/<session-id>/` and the remaining answers in `docs/OPEN_QUESTIONS.md` are filled in. Intake, before any measurement, is `scripts/intake_report.py` and `docs/INTAKE.md`. The CV work is specified in `docs/CV_STRATEGY.md`.
